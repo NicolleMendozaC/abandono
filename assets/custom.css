@@ -1,0 +1,82 @@
+/* assets/custom.css — Estilos globales del dashboard de attrition */
+
+/* ── Tipografía y base ─────────────────────────────────────────────────── */
+body {
+  font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #f7f8fc;
+  color: #3d3d3d;
+}
+
+/* ── Navbar ─────────────────────────────────────────────────────────────── */
+.dash-navbar {
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+/* ── Tabs (Dash Bootstrap) ───────────────────────────────────────────────── */
+.nav-tabs .nav-link {
+  border-radius: 10px 10px 0 0 !important;
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: #666 !important;
+  border: none !important;
+  padding: 10px 18px !important;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-tabs .nav-link:hover {
+  background-color: #eef0f8 !important;
+  color: #3d3d3d !important;
+}
+
+.nav-tabs .nav-link.active {
+  background-color: #ffffff !important;
+  color: #3d3d3d !important;
+  border-bottom: 3px solid #C7CEEA !important;
+  font-weight: 700 !important;
+}
+
+.tab-content {
+  background-color: #ffffff;
+  border-radius: 0 16px 16px 16px;
+  padding: 0;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+
+/* ── Cards ───────────────────────────────────────────────────────────────── */
+.card {
+  transition: box-shadow 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.12) !important;
+}
+
+/* ── Sliders ─────────────────────────────────────────────────────────────── */
+.rc-slider-track {
+  background-color: #C7CEEA !important;
+}
+
+.rc-slider-handle {
+  border-color: #C7CEEA !important;
+  box-shadow: 0 0 0 3px rgba(199, 206, 234, 0.35) !important;
+}
+
+/* ── Dropdown ─────────────────────────────────────────────────────────────── */
+.Select-control {
+  border-radius: 10px !important;
+  border: 1.5px solid #e0e0e0 !important;
+}
+
+/* ── Scrollbar ────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar        { width: 6px; height: 6px; }
+::-webkit-scrollbar-track  { background: #f1f1f1; }
+::-webkit-scrollbar-thumb  { background: #C7CEEA; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #B5EAD7; }
+
+/* ── Responsividad ────────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .nav-tabs .nav-link {
+    font-size: 0.78rem;
+    padding: 8px 10px !important;
+  }
+}
